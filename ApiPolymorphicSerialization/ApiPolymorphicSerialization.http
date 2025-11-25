@@ -1,0 +1,6 @@
+@ApiPolymorphicSerialization_HostAddress = http://localhost:5018
+
+GET {{ApiPolymorphicSerialization_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
